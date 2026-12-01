@@ -1,0 +1,123 @@
+:root { font-family: Inter, "Segoe UI", Arial, sans-serif; color: #1d2638; background: #f4f6fa; font-synthesis: none }
+* { box-sizing: border-box }
+body { margin: 0; direction: rtl; min-width: 320px; min-height: 100vh }
+button, input, select, textarea { font: inherit }
+button { cursor: pointer }
+.app-shell { min-height: 100vh; display: grid; grid-template-columns: 230px 1fr }
+.sidebar { position: sticky; top: 0; height: 100vh; background: #fff; border-left: 1px solid #e8ebf1; padding: 28px 18px 18px; display: flex; flex-direction: column }
+.brand { display: flex; align-items: center; gap: 10px; padding: 0 8px 28px }
+.brand-mark, .avatar { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: #5b5bd6; color: white; font-weight: 800 }
+.brand > div:last-child { display: flex; flex-direction: column }
+.brand span, .sidebar-footer span { color: #9097a5; font-size: 12px }
+.sidebar nav { border-top: 1px solid #eef0f5; padding-top: 18px }
+.nav-item { width: 100%; border: 0; background: #edeefd; color: #5353c9; border-radius: 10px; display: flex; align-items: center; gap: 10px; padding: 12px 14px; font-weight: 700 }
+.sidebar-footer { margin-top: auto; border-top: 1px solid #eef0f5; padding: 18px 6px 4px; display: flex; align-items: center; gap: 9px }
+.sidebar-footer .avatar { width: 36px; height: 36px; font-size: 14px }
+.sidebar-footer > div:last-child { display: flex; flex-direction: column }
+main { min-width: 0 }
+.topbar { height: 108px; background: #fff; border-bottom: 1px solid #e8ebf1; display: flex; align-items: center; justify-content: space-between; padding: 0 42px }
+.topbar h1 { margin: 4px 0 0; font-size: 25px }
+.eyebrow { color: #969dab; font-size: 12px; font-weight: 700 }
+.button { border: 0; border-radius: 9px; min-height: 42px; padding: 0 16px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700 }
+.button.primary { background: #5b5bd6; color: white; box-shadow: 0 5px 14px #5b5bd62d }
+.button.secondary { background: #edf0f5; color: #596174 }
+.summary-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding: 24px 42px 12px }
+.summary-card { height: 92px; background: #fff; border: 1px solid #e7eaf1; border-radius: 12px; display: flex; align-items: center; gap: 12px; padding: 18px }
+.summary-icon { width: 48px; height: 48px; border-radius: 10px; display: grid; place-items: center }
+.summary-icon.purple { background: #efeffd; color: #6565d8 }.summary-icon.green { background: #e9f7ef; color: #35a56d }.summary-icon.orange { background: #fff2e8; color: #e79450 }
+.summary-card > div:last-child { display: flex; flex-direction: column; gap: 5px }.summary-card span { color: #8b92a1; font-size: 13px }.summary-card b { font-size: 21px }
+.properties-section { padding: 12px 42px 40px }
+.section-toolbar { height: 58px; display: flex; gap: 10px }
+.search { width: 320px; height: 42px; background: #fff; border: 1px solid #e2e6ed; border-radius: 9px; display: flex; align-items: center; gap: 8px; padding: 0 12px; color: #9ba2af }
+.search input { border: 0; outline: 0; width: 100%; direction: rtl }.filter-button { height: 42px; border: 1px solid #e2e6ed; background: #fff; border-radius: 9px; display: flex; align-items: center; gap: 7px; padding: 0 13px }
+.cards-grid { display: grid; grid-template-columns: repeat(2, minmax(320px, 1fr)); gap: 18px }
+.property-card { background: #fff; border: 1px solid #e5e8ef; border-radius: 13px; padding: 20px; box-shadow: 0 3px 12px #29344b08 }
+.card-header { display: flex; justify-content: space-between; align-items: center }.property-icon { width: 44px; height: 44px; border-radius: 10px; background: #f0f0fd; color: #6262d2; display: grid; place-items: center }
+.card-actions { display: flex; gap: 5px }.card-actions button { width: 32px; height: 32px; border: 0; border-radius: 8px; background: #f4f5f8; color: #8b91a0; display: grid; place-items: center }
+.property-card h2 { font-size: 17px; margin: 14px 0 3px }.address { color: #9299a7; font-size: 13px; margin: 0 0 14px }
+.contract-block { border: 1px solid #edf0f4; border-radius: 10px; padding: 13px; margin-top: 10px }.contract-block.tenant { background: #fcfcff }
+.block-title { display: flex; justify-content: space-between; align-items: center; padding-bottom: 10px; border-bottom: 1px solid #eef0f4 }.block-title > span { display: flex; align-items: center; gap: 7px; color: #575f70; font-weight: 700 }.block-title b { color: #777f90; font-size: 12px }
+.info-row { display: flex; justify-content: space-between; align-items: center; padding-top: 10px }.info-row > span { color: #969dab; font-size: 12px }.info-row strong, .tenant-math strong { color: #5a5bc8 }.info-row small, .tenant-math small { color: #9ba1ac; font-weight: 400 }
+.utilities { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; margin-top: 10px; color: #939aa8; font-size: 11px }.utilities b { color: #596174 }
+.date-row { display: flex; align-items: center; gap: 6px; color: #777f8f; font-size: 12px; margin-top: 10px }.pdf-link, .drive-link { display: inline-flex; align-items: center; gap: 5px; color: #6262ca; text-decoration: none; font-size: 12px; margin-top: 9px }
+.tenant-math { display: flex; justify-content: space-between; align-items: center; padding-top: 11px }.tenant-math span { color: #8c94a3; font-size: 12px }.profit-row { height: 54px; margin-top: 12px; border-radius: 9px; background: #effbf4; display: flex; align-items: center; justify-content: space-between; padding: 0 14px }.profit-row span { color: #56a476 }.profit-row b { color: #188d50; font-size: 18px }
+.empty-state { text-align: center; color: #9299a7; padding: 70px }.empty-state h3 { color: #5e6676 }
+.modal-backdrop { position: fixed; inset: 0; background: #18203666; backdrop-filter: blur(3px); z-index: 20; display: grid; place-items: center; padding: 20px }.modal { width: min(760px, 96vw); max-height: 92vh; overflow-y: auto; background: #fff; border-radius: 14px; box-shadow: 0 24px 70px #11182738 }.modal-header { height: 82px; padding: 18px 24px; border-bottom: 1px solid #edf0f4; display: flex; align-items: center; justify-content: space-between }.modal-header h2 { margin: 3px 0 0 }.icon-button { width: 36px; height: 36px; border: 0; border-radius: 8px; background: #f3f4f7; color: #7b8291 }
+.modal form { padding: 20px 24px 24px }.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px }.field { display: flex; flex-direction: column; gap: 7px; color: #656d7d; font-size: 12px }.span-2 { grid-column: 1 / -1 }.field input, .field select, .field textarea { width: 100%; border: 1px solid #dde2ea; border-radius: 8px; min-height: 42px; padding: 9px 11px; outline: none; background: #fff; color: #252d3d }.field textarea { resize: vertical }.field input:focus, .field select:focus, .field textarea:focus { border-color: #7777dc; box-shadow: 0 0 0 3px #5b5bd610 }.form-section { margin-top: 5px; border-bottom: 1px solid #edf0f4 }.form-section h3 { margin: 8px 0 10px; font-size: 14px }.input-money { position: relative }.input-money input { padding-left: 36px }.input-money b { position: absolute; left: 12px; top: 12px; color: #969dab }.upload-button { min-height: 42px; border: 1px dashed #babdea; background: #fafaff; color: #6262ca; border-radius: 8px; display: flex; align-items: center; justify-content: center; gap: 7px }.hidden { display: none }.profit-preview { margin-top: 18px; min-height: 68px; border-radius: 10px; background: #f7f8fb; display: grid; grid-template-columns: 1fr 20px 1fr 20px 1fr; align-items: center; text-align: center }.profit-preview > div { display: flex; flex-direction: column; gap: 5px }.profit-preview span { color: #9299a7; font-size: 11px }.profit-preview b { font-size: 15px }.profit-result b { color: #188d50 }.section-toolbar { position: relative }
+.filter-button.active { background: #efeffd; color: #5959ca; border-color: #dadaf8 }
+.filter-panel { position: absolute; top: 50px; right: 334px; z-index: 10; width: 280px; background: #fff; border: 1px solid #dde2ea; border-radius: 12px; box-shadow: 0 12px 32px #1f293726; padding: 14px; display: grid; gap: 10px }
+.filter-panel label { display: grid; gap: 5px; color: #656d7d; font-size: 12px }
+.filter-panel input { height: 38px; border: 1px solid #dde2ea; border-radius: 8px; padding: 0 10px; outline: none }
+.filter-panel input:focus { border-color: #7777dc }
+.filter-panel button { height: 38px; border: 0; border-radius: 8px; background: #f1f2f6; color: #687083; font-weight: 700 }
+.modal-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 18px }
+.contact-row, .tenant-form { display: grid; grid-template-columns: 1.2fr 1fr 80px; gap: 8px; align-items: center }
+.tenant-form { grid-template-columns: repeat(2, 1fr); border: 1px solid #e5e8ef; border-radius: 10px; padding: 12px }
+.tenant-form input, .tenant-form select, .contact-row input { width: 100%; min-height: 42px; border: 1px solid #dde2ea; border-radius: 8px; padding: 8px 10px }
+.tenant-form button, .contact-row button { min-height: 42px; border: 0; border-radius: 8px; background: #fff0f0; color: #a64646 }
+ .tenant-field { display: grid; gap: 6px; color: #656d7d; font-size: 13px }
+.tenant-field input, .tenant-field select { width: 100%; min-height: 46px; border: 1px solid #dde2ea; border-radius: 8px; padding: 8px 10px; font-size: 15px }
+.tenant-payment-preview { min-height: 72px; border-radius: 10px; background: #effbf4; display: grid; align-content: center; text-align: center; gap: 3px }
+.tenant-payment-preview span, .tenant-payment-preview small { color: #6e8a78; font-size: 12px }
+.tenant-payment-preview b { color: #188d50; font-size: 20px }
+.tenant-remove { min-height: 42px; border: 0; border-radius: 8px; background: #fff0f0; color: #a64646 }
+.tenant-contract-upload { display: grid; gap: 5px; font-size: 13px }
+.tenant-contract-upload input { border: 0; padding: 0 }
+.tenant-line { display: flex; justify-content: space-between; gap: 10px; border-top: 1px solid #edf0f4; padding: 10px 0 }
+.tenant-line > div { display: grid; gap: 4px }.tenant-line span { color: #8c94a3; font-size: 13px }.tenant-line strong { color: #5a5bc8 }.tenant-line small { color: #9ba1ac; margin-right: 3px }
+.loading-state { padding: 12px 0; color: #777f8f }.income-note { text-align: left; direction: ltr; color: #8c94a3; font-size: 12px; margin-top: 8px }
+.sidebar nav { display: grid; gap: 8px }
+.nav-item { margin: 0 }
+.nav-item:not(.active) { background: transparent; color: #747c8d }
+.nav-item:not(.active):hover { background: #f5f6fa }
+.entity-card { background: #fff; border: 1px solid #e5e8ef; border-radius: 13px; padding: 24px; min-height: 220px }
+.entity-icon { width: 44px; height: 44px; border-radius: 10px; background: #f0f0fd; color: #6262d2; display: grid; place-items: center }
+.entity-card h2 { margin: 14px 0 8px; font-size: 21px }
+.detail-line { display: flex; align-items: center; gap: 7px; color: #6f7787; margin: 8px 0 }
+.entity-properties { display: grid; gap: 8px; margin-top: 16px }
+.entity-properties > div { border: 1px solid #edf0f4; border-radius: 9px; padding: 12px; display: grid; gap: 5px }
+.entity-properties span, .entity-properties small { color: #7d8594; font-size: 13px }
+.entity-properties strong { color: #188d50 }
+.contract-card .contract-type { margin-top: 12px; color: #6262ca; font-size: 13px; font-weight: 700 }
+.contract-notes { color: #858d9b; font-size: 13px }
+
+/* Readable desktop sizing and generous card spacing */
+body { font-size: 16px }
+.topbar h1 { font-size: 28px }
+.eyebrow { font-size: 13px }
+.button { min-height: 46px; font-size: 15px }
+.summary-card { height: 104px; padding: 20px }
+.summary-card span { font-size: 15px }
+.summary-card b { font-size: 24px }
+.search, .filter-button { height: 46px; font-size: 15px }
+.search { width: 360px }
+.property-card { padding: 24px }
+.property-card h2 { font-size: 21px; margin: 16px 0 5px }
+.address { font-size: 15px; line-height: 1.5 }
+.contract-block { padding: 16px; margin-top: 12px }
+.block-title { padding-bottom: 12px }
+.block-title > span { font-size: 15px }
+.block-title b { font-size: 14px }
+.info-row { padding-top: 13px }
+.info-row > span { font-size: 14px }
+.info-row strong, .tenant-math strong { font-size: 18px }
+.info-row small, .tenant-math small { font-size: 13px }
+.utilities { gap: 8px; margin-top: 12px; font-size: 13px; line-height: 1.45 }
+.date-row { font-size: 14px; margin-top: 12px }
+.pdf-link, .drive-link { font-size: 14px; margin-top: 12px }
+.tenant-math { padding-top: 14px }
+.tenant-math span { font-size: 14px }
+.profit-row { height: 62px; margin-top: 14px }
+.profit-row span { font-size: 15px }
+.profit-row b { font-size: 21px }
+.field { font-size: 14px }
+.field input, .field select, .field textarea { min-height: 46px; font-size: 15px }
+.form-section h3 { font-size: 16px }
+.upload-button { min-height: 46px; font-size: 15px }
+.filter-panel { width: 320px }
+.filter-panel label { font-size: 14px }
+.filter-panel input { height: 42px; font-size: 15px }
+@media (max-width: 1050px) { .app-shell { grid-template-columns: 78px 1fr }.sidebar { padding-inline: 12px }.brand > div:last-child, .sidebar-footer > div:last-child, .nav-item:not(.active) { } .brand { justify-content: center }.brand > div:last-child, .sidebar-footer > div:last-child { display: none }.nav-item { justify-content: center }.nav-item { font-size: 0 }.nav-item svg { margin: 0 }.sidebar-footer { justify-content: center }.summary-grid, .properties-section { padding-inline: 24px }.topbar { padding-inline: 24px } }
+@media (max-width: 780px) { .filter-panel { right: 0; width: min(280px, calc(100vw - 32px)); }
+}
+@media (max-width: 780px) { .app-shell { display: block }.sidebar { display: none } .topbar { height: 86px }.summary-grid { grid-template-columns: 1fr }.summary-card { height: 78px }.cards-grid { grid-template-columns: 1fr }.topbar, .properties-section { padding-inline: 16px }.summary-grid { padding-inline: 16px }.section-toolbar { height: auto; margin-bottom: 12px }.search { width: 100% }.filter-button { font-size: 0 }.form-grid { grid-template-columns: 1fr }.span-2 { grid-column: auto }.profit-preview { grid-template-columns: 1fr }.profit-preview svg { display: none }.profit-preview > div { padding: 8px } }
